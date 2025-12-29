@@ -1,0 +1,14 @@
+Question 1: fastmcp hash in uv.lock
+Answer: sha256:fb3e365cc1d52573ab89caeba9944dd4b056149097be169bce428e011f0a57e5
+
+Question 2: FastMCP Transport
+Answer: SSE
+
+Question 3: character count
+Answer: 9184
+
+Question 4: "data" count
+Answer: 61
+
+Question 5: first search result for "demo"
+Answer: examples/testing_demo/README.md
